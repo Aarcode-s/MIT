@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE / editor settings
+.vscode/
+
+# MIT local repository metadata
+.mit/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+
+# Build artifacts
+build/
+dist/
+
+# Environment variables
+.env
