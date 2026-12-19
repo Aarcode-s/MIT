@@ -86,7 +86,7 @@ MIT/
 ### Setup
 
 ```powershell
-git clone https://github.com/<your-username>/MIT.git
+git clone https://github.com/Aarcode-s/MIT.git
 cd MIT
 python --version
 ```
