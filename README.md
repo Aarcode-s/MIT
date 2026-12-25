@@ -236,8 +236,6 @@ Working-directory hashing runs with `write=False`, so running `status` never wri
 
 ## Screenshots
 
-All screenshots below were captured from genuine PowerShell command executions in an isolated temporary demonstration repository.
-
 ### Repository Initialization
 ![Init](screenshots/01-init.png)
 
